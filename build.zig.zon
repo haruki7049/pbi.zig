@@ -1,0 +1,16 @@
+.{
+    .name = .pbi,
+    .version = "0.1.0",
+    .fingerprint = 0xc815619bacf27fa6,
+    .minimum_zig_version = "0.17.1",
+
+    .dependencies = .{},
+
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "LICENSE",
+        "README.md",
+    },
+}
